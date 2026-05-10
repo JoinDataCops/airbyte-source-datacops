@@ -1,0 +1,30 @@
+data:
+  name: DataCops
+  definitionId: datacops-source
+  connectorSubtype: api
+  connectorType: source
+  dockerImageName: airbyte/source-datacops
+  dockerRepositoryName: airbyte/source-datacops
+  githubIssueLabel: source-datacops
+  icon: icon.svg
+  license: MIT
+  maxSecondsBetweenMessages: 3600
+  registries:
+    cloud:
+      enabled: true
+    oss:
+      enabled: true
+  releases:
+    breakingChanges: {}
+  remoteRegistries:
+    pypi:
+      enabled: false
+  documentationUrl: https://docs.joindatacops.com/integrations/airbyte
+  tags:
+    - language:manifest-only
+    - keyword:fraud-detection
+    - keyword:bot-detection
+    - keyword:analytics
+  ab_internal:
+    ql: 100
+    sl: 100
